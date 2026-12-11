@@ -1,0 +1,4 @@
+[submodule "YOLOv11-RGBT"]
+	path = YOLOv11-RGBT
+	url = https://github.com/marymikkey/YOLOv11-RGBT.git
+	branch = ignore-regions

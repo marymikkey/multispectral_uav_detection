@@ -11,6 +11,12 @@ neck and three detection heads. Input: two video
 streams (visible + IR). Output: bounding boxes of drones in the visible-image coordinate
 system.
 
+The fork is included as the submodule `YOLOv11-RGBT`
+([marymikkey/YOLOv11-RGBT](https://github.com/marymikkey/YOLOv11-RGBT), branch `ignore-regions`).
+On this branch the classification loss is not computed for background inside ignore regions,
+read from `<root>/ignore/<split>/<name>.txt` next to `images/` and `labels/`.
+Clone with `git clone --recurse-submodules`.
+
 ## Results in brief
 
 Test set: Anti-UAV-RGBT (synchronised pairs), 640x640, one class (drone).
